@@ -1,4 +1,4 @@
-[![Verify Lean 4](https://github.com/sntntHb/form-20510-hearn-subset-sums-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/form-20510-hearn-subset-sums-lean4/actions/workflows/verify.yml)
+[![Verify Lean 4](https://github.com/sntntHb/form-20510-hearn-subset-sums-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/form-20510-hearn-subset-sums-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25473675.svg)](https://doi.org/10.5281/zenodo.25473675)
 
 # FORM-20510: Open Problems at the 2002 Dagstuhl Seminar on Algorithmic Combinatorial Game Theory
 
@@ -32,3 +32,7 @@ elan run leanprover/lean4:v4.36.0 lean HearnSubsetSums.lean
 # Independent Python stdlib verification
 python verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25473675`](https://doi.org/10.5281/zenodo.25473675)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25473674`](https://doi.org/10.5281/zenodo.25473674)
