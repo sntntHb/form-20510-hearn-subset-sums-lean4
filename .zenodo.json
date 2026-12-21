@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20510 Report: Open Problems at the 2002 Dagstuhl Seminar on Algorithmic Combinatorial Game Theory",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, standard axioms only) formalization: FORM-20510 Report: Open Problems at the 2002 Dagstuhl Seminar on Algorithmic Combinatorial Game Theory",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
